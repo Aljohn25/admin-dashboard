@@ -54,7 +54,7 @@ aside {
     background-color: #0f4c5c;
     grid-row: span 2;
     display: grid;
-    grid-template-rows: .5fr 1fr 1fr 2fr;
+    grid-template-rows: .5fr 1fr 1fr 1fr;
     gap: 20px;
     padding-left: 10px;
 }
@@ -74,7 +74,7 @@ aside {
     gap: 20px;
 }
 
-.primary-nav-logo {
+.primary-nav-logo, .secondary-nav-logo {
     height: 35px;
     width: 35px;
     fill: #ffffff;
