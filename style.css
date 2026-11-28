@@ -146,6 +146,39 @@ header {
 .header-profile {
   grid-row: 2;
   grid-column: 1;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding-left: 55px;
+  padding-bottom: 10px;
+}
+
+.profile-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+.profile-greeting {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.profile-message {
+  font-size: 20px;
+}
+
+.profile-name {
+  font-size: 25px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.profile-name span {
+  font-size: 18px;
 }
 
 .header-profile-setting {
