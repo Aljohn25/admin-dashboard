@@ -46,12 +46,12 @@ h1, h2, h3, h4, h5, h6 {
 .dashboard {
     height: 100dvh;
     display: grid;
-    grid-template-columns: 1fr 5fr;
+    grid-template-columns: 1fr 6fr;
     grid-template-rows: 1fr 5fr;
 }
 
 aside {
-    background-color: #0f4c5c;
+    background-color: #245B5B;
     grid-row: span 2;
     display: grid;
     grid-template-rows: .5fr 1fr 1fr 1fr;
@@ -62,13 +62,13 @@ aside {
 .logo svg {
   width: 70px;
   height: 70px;
-  fill: #b2d8d8;
+  fill: #9ecfcf;
 }
 
 .logo {
-    font-size: 45px;
+    font-size: 35px;
     font-weight: 500;
-    color: #b2d8d8;
+    color: #9ecfcf;
     display: flex;
     justify-content: flex-start;
     align-items: center;
@@ -77,9 +77,9 @@ aside {
 }
 
 .primary-nav-logo, .secondary-nav-logo {
-    height: 35px;
-    width: 35px;
-    fill: #b2d8d8;
+    height: 30px;
+    width: 30px;
+    fill: #9ecfcf;
 }
 
 ul { 
@@ -97,7 +97,7 @@ li a {
     align-items: center;
     justify-content: flex-start;
     color: #b2d8d8;
-    font-size: 32px;
+    font-size: 25px;
     gap: 30px;
 }
 
