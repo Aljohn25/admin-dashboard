@@ -108,13 +108,36 @@ li a:hover, li a:hover svg {
 }
 
 header {
-    background-color: whitesmoke;
+    background-color: #e0f0f0;
     grid-row: 1;
     grid-column: 2;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+.header-logo {
+  grid-row: 1;
+  grid-column: 1;
+}
+
+.header-profile {
+  grid-row: 2;
+  grid-column: 1;
+}
+
+.header-profile-setting {
+  grid-row: 1;
+  grid-column: 2;
+}
+
+.header-action-setting {
+  grid-row: 2;
+  grid-column: 2;
 }
 
 main {
-    background-color: grey;
+    background-color: #b2d8d8;
     grid-row: 2;
     grid-column: 2;
 }
