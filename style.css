@@ -113,12 +113,34 @@ header {
     grid-column: 2;
     display: grid;
     grid-template-columns: 2fr 1fr;
-    grid-template-rows: 1fr 1fr;
+    grid-template-rows: 1fr 2fr;
 }
 
-.header-logo {
+.header-searchbar {
   grid-row: 1;
   grid-column: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  padding-left: 50px;
+}
+
+.search-logo {
+  height: 32px;
+  width: 32px;
+}
+
+.header-searchbar input {
+  border: none;
+  border-radius: 15px;
+  padding-left: 15px;
+  outline: none;
+  background: #b2d8d8;
+  height: 50%;
+  width: 60%;
+  font-size: 14px;
+  color: #1f2d2d;
 }
 
 .header-profile {
