@@ -351,8 +351,52 @@ h3 {
 
 .card-content2 {
   background-color: #E8EFF5;
-  border: 2px solid #34495E;
+  border: 1px solid #34495E;
+  border-radius: 10px;
 }
+
+.card-credits {
+  height: 100%;
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr 1fr;
+  grid-template-columns: 1fr;
+}
+
+.credits-profile {
+  display: flex;
+  align-items: center;
+  padding-left: 10%;
+  gap: 10px;
+}
+
+.credits-image {
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+}
+
+.credits-image:hover {
+  position: fixed;
+  cursor: pointer;
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+}
+
+.credits-image:hover + div {
+  margin-left: 110px;
+}
+
+.credits-name {
+  font-size: 17px;
+  color:#34495E;
+}
+
+.credits-title {
+  color: grey;
+  font-size: 15px;
+}
+
 
 
 
