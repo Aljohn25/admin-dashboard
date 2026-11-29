@@ -284,6 +284,24 @@ h3 {
   background-color: #E8EFF5;
   border-left: 18px solid #34495E;
   border-radius: 10px;
+  display: grid;
+  grid-template-rows: .5fr 3fr 1fr;
+  padding: 20px;
+}
+
+.card-project p {
+  font-size: 20px;
+  text-wrap: balance;
+}
+.card-icons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  padding-right: 20px;
+}
+.card-project svg {
+  height: 30px;
+  width: 30px;
 }
 
 .content2 {
