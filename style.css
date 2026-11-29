@@ -280,6 +280,7 @@ h3 {
   padding-bottom: 100px;
   gap: 25px;
 }
+
 .card-project {
   background-color: #E8EFF5;
   border-left: 18px solid #34495E;
@@ -287,21 +288,44 @@ h3 {
   display: grid;
   grid-template-rows: .5fr 3fr 1fr;
   padding: 20px;
+  transition: transform 0.10s ease, box-shadow 0.10s ease, border-left-color 0.10s ease;
+}
+
+.card-project:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(52, 73, 94, 0.2);
+  border-left-color: #2980B9;
 }
 
 .card-project p {
   font-size: 20px;
   text-wrap: balance;
+  color: grey;
+  transition: color 0.25s ease;
 }
+
+.card-project:hover p {
+  color: #4a5560;
+}
+
 .card-icons {
   display: flex;
   justify-content: flex-end;
   gap: 20px;
   padding-right: 20px;
 }
+
 .card-project svg {
   height: 30px;
   width: 30px;
+  fill: #34495E;
+  cursor: pointer;
+  transition: transform 0.2s ease, fill 0.2s ease;
+}
+
+.card-project svg:hover {
+  transform: scale(1.2);
+  fill: #2980B9;
 }
 
 .content2 {
