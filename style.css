@@ -44,7 +44,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .dashboard {
-  height: 100dvh;
+  min-height: 100dvh;
   display: grid;
   grid-template-columns: 1fr 6fr;
   grid-template-rows: 1fr 5fr;
@@ -390,18 +390,24 @@ h3 {
   height: 45px;
   width: 45px;
   border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+  transform-origin: left center;
+  transition: transform 0.2s ease;
 }
 
 .credits-image:hover {
-  position: fixed;
   cursor: pointer;
-  height: 100px;
-  width: 100px;
-  border-radius: 50%;
+  transform: scale(2.22); /* 45px x 2.22 = 100px */
+  z-index: 1;
+}
+
+.credits-image + div {
+  transition: transform 0.2s ease;
 }
 
 .credits-image:hover + div {
-  margin-left: 110px;
+  transform: translateX(55px); /* 100px - 45px */
 }
 
 .credits-name {
@@ -415,10 +421,151 @@ h3 {
 }
 
 
+/* =========================================================
+   RESPONSIVE: only applies on smaller screens.
+   Desktop (above 1200px) looks exactly as before.
+   ========================================================= */
 
+/* ---------- Laptops / small desktops ---------- */
+@media (max-width: 1200px) {
+  .dashboard {
+    grid-template-columns: 220px 1fr;
+  }
 
+  .logo { font-size: 28px; }
+  .logo svg { width: 50px; height: 50px; }
+  li a { font-size: 20px; gap: 15px; }
+  ul { padding-left: 20px; }
 
+  main,
+  .main-content {
+    grid-template-columns: 1fr 260px;
+  }
 
+  .content1 {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: none;
+    padding-left: 30px;
+    padding-bottom: 40px;
+  }
 
+  .content2 {
+    padding-right: 30px;
+    padding-bottom: 40px;
+  }
 
+  .main-title1 { padding-left: 30px; }
 
+  .header-profile,
+  .header-searchbar,
+  .header-profile-setting,
+  .header-action-setting {
+    padding-left: 30px;
+  }
+}
+
+/* ---------- Tablets & phones: stack everything ---------- */
+@media (max-width: 900px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  /* sidebar becomes a top section */
+  aside {
+    grid-row: auto;
+    grid-template-rows: auto;
+    gap: 10px;
+    padding: 15px 10px;
+  }
+
+  .logo { padding-left: 10px; }
+
+  aside ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 25px;
+    padding-left: 20px;
+  }
+
+  li a { font-size: 18px; gap: 10px; }
+
+  /* header becomes a single column */
+  header {
+    grid-column: 1;
+    grid-row: auto;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 15px;
+    padding: 20px 0;
+  }
+
+  .header-searchbar,
+  .header-profile,
+  .header-profile-setting,
+  .header-action-setting {
+    grid-row: auto;
+    grid-column: 1;
+    padding: 0 20px;
+  }
+
+  .header-searchbar input {
+    width: 100%;
+    height: 40px;
+    flex: 1;
+  }
+
+  .profile-image { width: 90px; height: 90px; }
+
+  /* main: titles and content interleave in one column */
+  main {
+    grid-column: 1;
+    grid-row: auto;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    align-items: start;
+    gap: 15px;
+    padding: 20px 0;
+  }
+
+  .main-content { display: contents; }
+
+  .main-title1 { grid-row: 1; grid-column: 1; padding-left: 20px; }
+  .content1    { grid-row: 2; grid-column: 1; }
+  .main-title2 { grid-row: 3; grid-column: 1; padding-left: 20px; }
+  .content2    { grid-row: 4; grid-column: 1; }
+
+  .content1 {
+    padding: 0 20px;
+    gap: 20px;
+  }
+
+  .content2 {
+    grid-template-rows: auto;
+    padding: 0 20px 20px;
+    gap: 15px;
+  }
+
+  .card-credits {
+    grid-template-rows: none;
+    gap: 10px;
+    padding: 10px 0;
+  }
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 600px) {
+  .content1 {
+    grid-template-columns: 1fr;
+  }
+
+  .card-project p { font-size: 17px; }
+  .card-project { padding: 15px; }
+
+  .header-action-setting {
+    flex-wrap: wrap;
+  }
+
+  .profile-message { font-size: 17px; }
+  .profile-name { font-size: 21px; }
+}
