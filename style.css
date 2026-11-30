@@ -114,7 +114,6 @@ header {
   display: grid;
   grid-template-columns: 2fr 1fr;
   grid-template-rows: 1fr 2fr;
-
   box-shadow: 0 4px 10px rgba(52, 73, 94, 0.20);
   position: relative;
   z-index: 10;
@@ -250,6 +249,7 @@ main {
   grid-template-columns: 4fr 1fr;
   grid-template-rows: 50px 1fr;
   align-items: center;
+  padding-top: 20px;
 }
 
 h3 {
@@ -272,7 +272,7 @@ h3 {
   height: 100%;
   grid-template-columns: 4fr 1fr;
   grid-template-rows: 1fr;
-  gap: 20px;
+  gap: 25px;
 }
 
 .content1 {
@@ -353,6 +353,19 @@ h3 {
   background-color: #E8EFF5;
   border: 1px solid #34495E;
   border-radius: 10px;
+}
+
+.card-announcements {
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  color: grey;
+  padding: 10px;
+  text-align: balance;
+  gap:5px;
+}
+
+.add-border {
+  border-bottom: 2px solid #CFDCE8;
 }
 
 .card-credits {
