@@ -372,12 +372,12 @@ h3 {
   grid-template-rows: 1fr 1fr 1fr;
   color: grey;
   padding: 10px;
-  text-align: balance;
   gap:5px;
 }
 
 .announcement p{
   padding-top: 7px;
+  font-size: 17px;
 }
 
 .add-border {
