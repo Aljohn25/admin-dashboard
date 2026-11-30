@@ -364,6 +364,10 @@ h3 {
   gap:5px;
 }
 
+.announcement p{
+  padding-top: 7px;
+}
+
 .add-border {
   border-bottom: 2px solid #CFDCE8;
 }
@@ -378,7 +382,7 @@ h3 {
 .credits-profile {
   display: flex;
   align-items: center;
-  padding-left: 10%;
+  padding-left: 15px;
   gap: 10px;
 }
 
